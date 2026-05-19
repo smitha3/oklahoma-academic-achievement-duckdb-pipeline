@@ -1,0 +1,10 @@
+name: 'okla_real_dbt'
+version: '1.0.0'
+profile: 'okla_real_dbt'
+
+models:
+  okla_dbt_real:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
